@@ -3,8 +3,8 @@
 > **URL pública HTTPS:** completar después de publicar: `https://TU-URL/`
 
 ## Integrantes
-- Integrante 1: completar nombre y sección
-- Integrante 2: completar nombre y sección
+- Integrante 1: Erik Albanez
+- Integrante 2: Renata Dahmen
 
 ## Problema real
 Completar con una experiencia real del servidor FiveM: qué situación de tráfico anormal o preocupación de seguridad se presentó, cuándo ocurre y qué consecuencias tiene. No afirmar que hubo un ataque si no está confirmado.
