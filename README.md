@@ -406,9 +406,8 @@ El proyecto implementa operaciones CRUD, validaciones de datos, almacenamiento p
 Esta solución constituye una base para futuras mejoras, como la integración con herramientas de monitoreo del servidor y sistemas externos de mitigación DDoS.
 
 ## 12. Repositorio
-RenyMandarina-bot
 
 Código fuente:
 
-https://github.com/TU-USUARIO/fivem-shield-api
+https://github.com/renymandarina-bot/fivem-shield-api
 
