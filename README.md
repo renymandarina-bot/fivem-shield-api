@@ -1,6 +1,12 @@
 # FiveM Shield API
 
-> **URL pública HTTPS:** (https://fivem-shield-api.onrender.com/)
+**API pública:** [https://fivem-shield-api.onrender.com/](https://fivem-shield-api.onrender.com/)
+
+**Documentación interactiva:** [https://fivem-shield-api.onrender.com/docs](https://fivem-shield-api.onrender.com/docs)
+
+**Listado de incidentes:** [https://fivem-shield-api.onrender.com/incidentes](https://fivem-shield-api.onrender.com/incidentes)
+
+**Estadísticas:** [https://fivem-shield-api.onrender.com/estadisticas](https://fivem-shield-api.onrender.com/estadisticas)
 
 ## Integrantes
 - Integrante 1: Erik Albanez
