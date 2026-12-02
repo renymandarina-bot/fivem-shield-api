@@ -8,8 +8,8 @@ https://fivem-shield-api.onrender.com/
 
 ## 1. Integrantes y sección
 
-- Integrante 1: Erik Albanes
-- Integrante 2: Renata Dahmen
+- Integrante 1: Erik Albanes / RUT: 
+- Integrante 2: Renata Dahmen / RUT: 21.469.749-1
 - Asignatura: Taller de Programación II
 - Sección: NRC-27084
 - Docente: Guillermo Fuentes
@@ -411,3 +411,7 @@ Código fuente:
 
 https://github.com/renymandarina-bot/fivem-shield-api
 
+
+
+## IMPORTANTE
+Documento realizado por IA y verificado por ambos integrantes.
